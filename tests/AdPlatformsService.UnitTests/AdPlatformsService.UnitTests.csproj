@@ -18,4 +18,10 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AdPlatformsService.Contracts\AdPlatformsService.Contracts.csproj" />
+    <ProjectReference Include="..\..\src\AdPlatformsService.Application\AdPlatformsService.Application.csproj" />
+    <ProjectReference Include="..\..\src\AdPlatformsService.Infrastructure\AdPlatformsService.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

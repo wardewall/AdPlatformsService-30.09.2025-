@@ -16,6 +16,7 @@
   <ItemGroup>
     <ProjectReference Include="..\AdPlatformsService.Application\AdPlatformsService.Application.csproj" />
     <ProjectReference Include="..\AdPlatformsService.Contracts\AdPlatformsService.Contracts.csproj" />
+    <ProjectReference Include="..\AdPlatformsService.Infrastructure\AdPlatformsService.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
